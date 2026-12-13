@@ -242,13 +242,10 @@ An implementation of the classic game using programming logic.
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
+
 ## 📈 Contribution Activity
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=unnatijanani&bg_color=0D1117&color=C084FC&line=22D3EE&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
+[![Unnati's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=unnatijanani&theme=tokyo-night&hide_border=true&area=true)](https://github.com/unnatijanani)
 
 ---
 
