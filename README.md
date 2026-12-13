@@ -243,11 +243,6 @@ An implementation of the classic game using programming logic.
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
 
-## 📈 Contribution Activity
-
-[![Unnati's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=unnatijanani&theme=tokyo-night&hide_border=true&area=true)](https://github.com/unnatijanani)
-
----
 
 <!-- ==================== SNAKE ANIMATION ==================== -->
 
